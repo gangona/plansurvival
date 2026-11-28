@@ -343,14 +343,14 @@ table.top tr.grp td{background:var(--ol-dark,#2b3d1c);color:#e8e2c8;font-family:
       <div class="big">SUPERVIVENC<b>IA</b></div>
       <small>Supervivencia en tiempos de IA</small>
     </div>
-    <div class="ver">v2.26 (07.10.2026)</div>
+    <div class="ver">v2.31 (18.11.2026)</div>
     <div class="hitcounter">VISITAS: <span class="digits" id="hitcount">------</span></div>
   </div>
 </aside>
 
 <!-- ================= VENTANA ================= -->
 <main class="window raised">
-  <div class="titlebar"><span class="tb-ico"></span><span id="winTitle">SUPERVIVENCIA.EXE</span><span class="tb-ver" id="tbVer" title="Versión de la web">v2.26</span>
+  <div class="titlebar"><span class="tb-ico"></span><span id="winTitle">SUPERVIVENCIA.EXE</span><span class="tb-ver" id="tbVer" title="Versión de la web">v2.31</span>
     <div class="tb-btns"><b class="raised">_</b><b class="raised">□</b><b class="raised">×</b></div>
   </div>
   <div class="body" id="body">
@@ -564,6 +564,8 @@ const TOP = {
   ["Semillas de variedades tradicionales","De polinización abierta: puedes guardar tu propia semilla cada año.","b","amazon","semillas huerto variedades tradicionales","agricultura-emergencia"],
   ["Kit de riego por goteo","Ahorra un 30–50 % de agua y tiempo en el huerto.","m","leroy","kit riego goteo huerto","agricultura-emergencia"],
   ["Manta térmica de cultivo","Protege de heladas ligeras y de insectos.","b","leroy","manta termica cultivo","agricultura-emergencia"],
+  ["Ósmosis inversa portátil off-grid (Crystal Quest R.O.VER)", "Potabiliza agua de ríos y lagos con panel solar, batería y bomba: unos 750 L/día. ~25 kg; desecha la mitad o más del agua y no está pensada para agua de mar.", "a", "amazon", "osmosis inversa portatil", "agua"],
+  ["Cubiertos de campo (spork o juego metálico con funda)", "Comer de latas y bolsas sin depender de nada desechable; el titanio no pesa casi nada.", "b", "decathlon", "cubiertos camping", "comida"]
 ],
 climatologia:[
   ["Manta térmica de emergencia","Pesa casi nada y reduce mucho la pérdida de calor corporal.","b","decathlon","manta termica emergencia","calor-frio"],
@@ -595,7 +597,11 @@ climatologia:[
   ["Lona tipo tarp 3×3 m","Refugio rápido contra lluvia y viento en muchas configuraciones.","m","decathlon","tarp lona","refugio"],
   ["Tienda de campaña de 3 estaciones","Refugio rápido y fiable, mucho mejor que improvisar.","m","decathlon","tienda campaña 3 estaciones","refugio"],
   ["Saco vivac impermeable","Protege el saco de agua, nieve y viento sin necesidad de tienda.","m","decathlon","funda vivac","refugio"],
-  ["Tienda de 4 estaciones / expedición","Aguanta nieve y viento fuerte de montaña.","a","","","refugio"]
+  ["Tienda de 4 estaciones / expedición","Aguanta nieve y viento fuerte de montaña.","a","","","refugio"],
+  ["Saco de emergencia térmico (bivy aluminizado)", "Como una manta térmica pero cerrada: conserva mucho mejor el calor y pesa unos 100–200 g.", "b", "amazon", "saco emergencia termico", "calor-frio"],
+  ["Poncho-tarp militar", "Chubasquero que se abre en lona para montar un refugio rápido; dos piezas en una.", "m", "amazon", "poncho tarp militar", "refugio"],
+  ["Catre o camastro plegable", "Te separa del suelo frío y húmedo en un refugio o una evacuación larga.", "m", "decathlon", "catre plegable camping", "refugio"],
+  ["Pañuelo shemagh", "Protege del sol, el frío y el polvo; prefiltra agua turbia antes de potabilizarla.", "b", "amazon", "shemagh", "ropa-tiers"]
 ],
 herramientas:[
   ["Multiherramienta (tipo Leatherman / Victorinox)","Alicates, cortacables, cuchilla, sierra y destornilladores en el bolsillo.","b","amazon","multiherramienta leatherman","herramientas-manuales"],
@@ -627,7 +633,13 @@ herramientas:[
   ["Surtido de tornillos, tacos y arandelas (M4–M8)","Fijaciones en madera, pared y metal.","m","leroy","surtido tornillos tacos","accesorios-otros"],
   ["Cinchas con trinquete","Asegurar cargas en coche, baca o remolque.","m","leroy","cincha trinquete","accesorios-otros"],
   ["Caja de herramientas rígida","Todo ordenado, seco y listo para llevar.","m","leroy","caja de herramientas","accesorios-otros"],
-  ["Sierra de cadena de bolsillo","Cortar troncos gruesos a dos manos con muy poco peso.","a","amazon","sierra cadena bolsillo","accesorios-otros"]
+  ["Sierra de cadena de bolsillo","Cortar troncos gruesos a dos manos con muy poco peso.","a","amazon","sierra cadena bolsillo","accesorios-otros"],
+  ["Pala táctica plegable multifunción", "Pala, pico, hacha, sierra y cuchilla en una sola herramienta de mochila. Más versátil que robusta: para cavar mucho, una pala de verdad.", "a", "amazon", "pala tactica plegable multifuncion", "herramientas-manuales"],
+  ["Bomba de sifón manual (combustible y agua)", "Trasvasa gasolina, gasoil o agua sin chupar del tubo. Usa una para combustible y otra distinta para agua potable.", "a", "amazon", "bomba sifon manual combustible", "accesorios-otros"],
+  ["Cuchillo de hoja fija (tipo Mora o Glock FM78)", "Más robusto que una navaja para leña, cuerdas y tareas de campo. Llévalo solo cuando haya un motivo justificado (campo, trabajo).", "b", "amazon", "cuchillo hoja fija mora", "herramientas-manuales"],
+  ["Afilador portátil de diamante o carburo", "Un filo cuidado corta mejor y es más seguro: cabe en el bolsillo y sirve para cuchillo, hacha y tijeras.", "b", "amazon", "afilador portatil diamante", "herramientas-manuales"],
+  ["Cuerda semiestática 10–11 mm (30 m)", "Izar cargas, asegurar una lona o un árbol y hacer de tendedero de emergencia. Descolgarse con ella solo con formación.", "m", "decathlon", "cuerda semiestatica", "accesorios-otros"],
+  ["Llave multiusos de armarios y grifos", "Cuadradillos y triángulos para abrir registros, armarios de contadores y grifos de jardín de tu propia vivienda.", "b", "amazon", "llave multiusos armarios cuadradillo", "accesorios-otros"]
 ],
 transporte:[
   ["Mochila de evacuación 40 L","Para dejar el coche y seguir a pie con agua, comida, luz y botiquín.","m","decathlon","mochila 40 litros trekking","general"],
@@ -691,7 +703,10 @@ transporte:[
   ["Multímetro digital","Mide voltaje, polaridad, fusibles y estado real de baterías.","m","amazon","multimetro digital","accesorios-electricidad"],
   ["Conectores Anderson + fusibles","Une paneles y baterías de forma segura y protegida.","m","amazon","conectores anderson fusible","accesorios-electricidad"],
   ["Regulador de carga MPPT","Protege la batería y saca más energía al panel.","a","amazon","regulador mppt","accesorios-electricidad"],
-  ["Inversor de onda senoidal pura 1.000 W","Convierte 12 V en 230 V aptos para electrónica.","a","amazon","inversor onda pura 1000w","accesorios-electricidad"]
+  ["Inversor de onda senoidal pura 1.000 W","Convierte 12 V en 230 V aptos para electrónica.","a","amazon","inversor onda pura 1000w","accesorios-electricidad"],
+  ["Bolsa Faraday para generador (Mission Darkness Dry Shield)", "Guarda un generador o estación de energía estanco y protegido frente a pulsos electromagnéticos.", "a", "amazon", "mission darkness faraday", "accesorios-electricidad"],
+  ["Protector EMP / sobretensiones para el cuadro (EMP Shield EU)", "Protege la instalación de la casa de rayos y picos de tensión; instalación por electricista autorizado.", "a", "amazon", "emp shield", "accesorios-electricidad"],
+  ["Barras de luz química (cyalume)", "Hasta 12 h de luz sin pilas ni chispa: seguras si hay olor a gas y útiles para señalizar.", "b", "amazon", "barras luz quimica", "accesorios-electricidad"]
 ],
 tecnologia:[
   ["Radio AM/FM a pilas","Información oficial en un apagón; semanas con un juego de pilas.","b","amazon","radio portatil pilas am fm","radio-walkies"],
@@ -723,7 +738,10 @@ tecnologia:[
   ["Memoria USB cifrada","Tus documentos siempre contigo y seguros.","m","amazon","memoria usb cifrada","datos-ciberseguridad"],
   ["Disco SSD externo","Copia de seguridad 3-2-1 fuera del ordenador.","m","amazon","ssd externo 1tb","datos-ciberseguridad"],
   ["Llave de seguridad FIDO2","Protege tus cuentas aunque te roben la contraseña.","m","amazon","yubikey","datos-ciberseguridad"],
-  ["Bolsa Faraday","Aísla móvil o llaves del coche de señales y rastreo.","a","amazon","bolsa faraday","datos-ciberseguridad"]
+  ["Bolsa Faraday","Aísla móvil o llaves del coche de señales y rastreo.","a","amazon","bolsa faraday","datos-ciberseguridad"],
+  ["TYT MD-UV390 (DMR, IP67)", "Walkie bibanda analógico y digital DMR, sumergible y robusto. Escuchar es libre; transmitir exige licencia de radioaficionado.", "a", "amazon", "tyt md-uv390", "radio-walkies"],
+  ["Xiegu X6200 (transceptor HF portátil)", "Onda corta con batería integrada: contactos a cientos o miles de km sin repetidores ni internet. Requiere licencia.", "a", "amazon", "xiegu x6200", "radio-walkies"],
+  ["Antena HF portátil JPC-12", "Vertical plegable de 7 a 52 MHz que se monta en minutos: convierte una radio HF en estación de campo.", "a", "amazon", "antena jpc-12", "radio-walkies"]
 ],
 salud:[
   ["Manual de primeros auxilios en papel","Funciona sin batería, cobertura ni internet.","b","amazon","manual primeros auxilios","primeros-auxilios"],
@@ -755,7 +773,8 @@ salud:[
   ["Parche torácico con válvula","Sella heridas abiertas de tórax. Requiere formación.","a","amazon","chest seal parche toracico","botiquin"],
   ["Pastillero semanal hermético","Medicación personal organizada y protegida.","b","amazon","pastillero semanal","botiquin"],
   ["Sales de rehidratación oral","Lo más útil ante diarrea, vómitos o calor extremo.","b","amazon","sales rehidratacion oral","naturaleza"],
-  ["Guía de plantas y setas de España","Identificar antes de comer: evita confusiones mortales.","m","amazon","guia plantas setas españa","naturaleza"]
+  ["Guía de plantas y setas de España","Identificar antes de comer: evita confusiones mortales.","m","amazon","guia plantas setas españa","naturaleza"],
+  ["Mochila de primera intervención completa (Scherber First Responder)", "Botiquín profesional con material de trauma, inmovilización y control de hemorragias. Solo rinde con formación: haz antes un curso de primeros auxilios o SVB.", "a", "amazon", "scherber first responder bag", "botiquin"]
 ],
 defensa:[
   ["Alarma personal 130 dB","Sirena al tirar de la anilla: pide ayuda sin enfrentarte.","b","amazon","alarma personal defensa","defensa-personal"],
@@ -819,7 +838,10 @@ construccion:[
   ["Convertidor DC-DC 12 V a USB-C PD 100 W","Alimenta la Starlink Mini desde una batería sin inversor.","m","amazon","convertidor 12v usb c pd 100w","otros-construccion"],
   ["SAI de 1.000 VA","Router, alarma y cámaras encendidos en un corte.","m","amazon","sai 1000va","otros-construccion"],
   ["Protector de sobretensiones para cuadro","Protege equipos de rayos y picos de tensión. Lo instala un electricista.","m","leroy","protector sobretensiones cuadro electrico","otros-construccion"],
-  ["Cámara 4G con panel solar","Vigila linderos sin luz ni wifi.","m","amazon","camara 4g solar","otros-construccion"]
+  ["Cámara 4G con panel solar","Vigila linderos sin luz ni wifi.","m","amazon","camara 4g solar","otros-construccion"],
+  ["Alarma perimetral inalámbrica (alcance ~800 m)", "Sensores de movimiento en el camino o la valla que avisan a un receptor en casa: sabes que alguien se acerca antes de que llegue.", "a", "amazon", "alarma perimetral inalambrica exterior", "seguridad-hogar"],
+  ["Bloqueador de puertas portátil", "Refuerza en segundos una puerta que abre hacia dentro (casa, hotel); sin obras.", "b", "amazon", "bloqueador puerta portatil", "seguridad-hogar"],
+  ["Alarma de anilla para cable trampa (tripwire)", "Al tensar el cable, una sirena avisa de que alguien cruza un paso o una valla. Sin cartuchos ni pirotecnia.", "b", "amazon", "alarma tripwire sirena", "seguridad-hogar"]
 ],
 otros:[
   ["Bolsa estanca para documentos","Papeles y móvil a salvo del agua.","b","decathlon","bolsa estanca"],
@@ -836,7 +858,8 @@ otros:[
   ["Bolsas de compresión","Más ropa en menos espacio.","b","decathlon","bolsa compresion"],
   ["Cinta reflectante","Hacerte visible de noche.","b","leroy","cinta reflectante"],
   ["Libreta impermeable y lápiz","Notas que no se borran con agua.","b","amazon","libreta impermeable"],
-  ["Mochila infantil de emergencia","Cada niño con su propio pequeño kit.","m","decathlon","mochila niño"]
+  ["Mochila infantil de emergencia","Cada niño con su propio pequeño kit.","m","decathlon","mochila niño"],
+  ["Libreta impermeable y lápiz", "Anotar contactos, rutas, dosis y horas aunque llueva y sin batería.", "b", "amazon", "libreta impermeable", "otros-varios"]
 ]
 };
 AREAS.forEach(a=>{ if(TOP[a.id]) a.top = TOP[a.id].map(([n,why,lvl,s,q,g])=> q.startsWith("http") ? {n,why,lvl,s,url:q,g} : {n,why,lvl,s,q,g}); });
