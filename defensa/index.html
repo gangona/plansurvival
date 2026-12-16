@@ -307,7 +307,7 @@ table.top tr.grp td{background:var(--ol-dark,#2b3d1c);color:#e8e2c8;font-family:
     <div class="sub-list"><a class="sub-link" href="../#que-es" data-go="supervivencia/que-es" data-q="que es prepararse">0.1 Qué es prepararse</a></div>
   </details><details class="nav-area" data-area="agua-comida" data-q="agua y comida">
     <summary><a class="area-link" href="../agua-comida/" data-go="agua-comida">1. Agua y Comida</a><span class="chev" aria-hidden="true">›</span></summary>
-    <div class="sub-list"><a class="sub-link" href="../agua-comida/#agua" data-go="agua-comida/agua" data-q="agua">1.1 Agua</a><a class="sub-link" href="../agua-comida/#comida" data-go="agua-comida/comida" data-q="comida">1.2 Comida</a><a class="sub-link" href="../agua-comida/#conservacion-alimentos" data-go="agua-comida/conservacion-alimentos" data-q="conservacion de alimentos">1.3 Conservación de alimentos</a><a class="sub-link" href="../agua-comida/#extras" data-go="agua-comida/extras" data-q="extras">1.4 Extras</a><a class="sub-link" href="../agua-comida/#agricultura-emergencia" data-go="agua-comida/agricultura-emergencia" data-q="agricultura de emergencia">1.5 Agricultura de emergencia</a><a class="sub-link" href="../agua-comida/#top" data-go="agua-comida/top" data-q="productos top">1.6 Top productos</a></div>
+    <div class="sub-list"><a class="sub-link" href="../agua-comida/#agua" data-go="agua-comida/agua" data-q="agua">1.1 Agua</a><a class="sub-link" href="../agua-comida/#comida" data-go="agua-comida/comida" data-q="comida">1.2 Comida</a><a class="sub-link" href="../agua-comida/#conservacion-alimentos" data-go="agua-comida/conservacion-alimentos" data-q="conservacion de alimentos">1.3 Conservación de alimentos</a><a class="sub-link" href="../agua-comida/#extras" data-go="agua-comida/extras" data-q="extras">1.4 Extras</a><a class="sub-link" href="../agua-comida/#agricultura-emergencia" data-go="agua-comida/agricultura-emergencia" data-q="agricultura de emergencia">1.5 Agricultura de emergencia</a><a class="sub-link" href="../agua-comida/#animales-granja" data-go="agua-comida/animales-granja" data-q="animales de granja">1.6 Animales de granja</a><a class="sub-link" href="../agua-comida/#top" data-go="agua-comida/top" data-q="productos top">1.7 Top productos</a></div>
   </details><details class="nav-area" data-area="climatologia" data-q="climatologia">
     <summary><a class="area-link" href="../climatologia/" data-go="climatologia">2. Climatología</a><span class="chev" aria-hidden="true">›</span></summary>
     <div class="sub-list"><a class="sub-link" href="../climatologia/#calor-frio" data-go="climatologia/calor-frio" data-q="calor y frio extremo">2.1 Calor y frío extremo</a><a class="sub-link" href="../climatologia/#ropa-tiers" data-go="climatologia/ropa-tiers" data-q="equipo de ropa y abrigo">2.2 Equipo de ropa y abrigo</a><a class="sub-link" href="../climatologia/#inundaciones" data-go="climatologia/inundaciones" data-q="inundaciones y otros riesgos">2.3 Inundaciones y otros riesgos</a><a class="sub-link" href="../climatologia/#refugio" data-go="climatologia/refugio" data-q="refugios">2.4 Refugios</a><a class="sub-link" href="../climatologia/#top" data-go="climatologia/top" data-q="productos top">2.5 Top productos</a></div>
@@ -344,14 +344,14 @@ table.top tr.grp td{background:var(--ol-dark,#2b3d1c);color:#e8e2c8;font-family:
       <div class="big">SUPERVIVENC<b>IA</b></div>
       <small>Supervivencia en tiempos de IA</small>
     </div>
-    <div class="ver">v2.26 (07.10.2026)</div>
+    <div class="ver">v2.33 (16.12.2026)</div>
     <div class="hitcounter">VISITAS: <span class="digits" id="hitcount">------</span></div>
   </div>
 </aside>
 
 <!-- ================= VENTANA ================= -->
 <main class="window raised">
-  <div class="titlebar"><span class="tb-ico"></span><span id="winTitle">SUPERVIVENCIA.EXE</span><span class="tb-ver" id="tbVer" title="Versión de la web">v2.26</span>
+  <div class="titlebar"><span class="tb-ico"></span><span id="winTitle">SUPERVIVENCIA.EXE</span><span class="tb-ver" id="tbVer" title="Versión de la web">v2.33</span>
     <div class="tb-btns"><b class="raised">_</b><b class="raised">□</b><b class="raised">×</b></div>
   </div>
   <div class="body" id="body">
@@ -798,7 +798,8 @@ const AREAS = [
 
     {id:"extras", w:true, t:"Extras", h:""},
 
-    {id:"agricultura-emergencia", w:true, t:"Agricultura de emergencia", h:""}
+    {id:"agricultura-emergencia", w:true, t:"Agricultura de emergencia", h:""},
+    {id:"animales-granja", w:true, t:"Animales de granja", h:""}
   ]},
 
 { id:"climatologia", titulo:"Climatología",
@@ -1061,6 +1062,12 @@ const TOP = {
   ["Semillas de variedades tradicionales","De polinización abierta: puedes guardar tu propia semilla cada año.","b","amazon","semillas huerto variedades tradicionales","agricultura-emergencia"],
   ["Kit de riego por goteo","Ahorra un 30–50 % de agua y tiempo en el huerto.","m","leroy","kit riego goteo huerto","agricultura-emergencia"],
   ["Manta térmica de cultivo","Protege de heladas ligeras y de insectos.","b","leroy","manta termica cultivo","agricultura-emergencia"],
+  ["Ósmosis inversa portátil off-grid (Crystal Quest R.O.VER)", "Potabiliza agua de ríos y lagos con panel solar, batería y bomba: unos 750 L/día. ~25 kg; desecha la mitad o más del agua y no está pensada para agua de mar.", "a", "amazon", "osmosis inversa portatil", "agua"],
+  ["Cubiertos de campo (spork o juego metálico con funda)", "Comer de latas y bolsas sin depender de nada desechable; el titanio no pesa casi nada.", "b", "decathlon", "cubiertos camping", "comida"],
+  ["Gallinero de madera con nidal (4–6 gallinas)", "Refugio nocturno seco y cerrado contra el zorro; con nidales y aseladero listos para empezar.", "b", "leroy", "gallinero madera", "animales-granja"],
+  ["Comedero y bebedero antidesperdicio para aves", "Pienso y agua limpios varios días sin atención diaria; menos ratas y menos desperdicio.", "b", "amazon", "comedero bebedero gallinas", "animales-granja"],
+  ["Incubadora automática de huevos", "Saca tus propios pollitos o codornices con volteo y temperatura automáticos: renuevas el corral sin comprar.", "m", "amazon", "incubadora automatica huevos", "animales-granja"],
+  ["Malla electrificada para aves (pastor eléctrico)", "Cercado móvil que frena a zorros y perros y deja rotar a las gallinas por el terreno.", "m", "amazon", "malla electrificada gallinas", "animales-granja"]
 ],
 climatologia:[
   ["Manta térmica de emergencia","Pesa casi nada y reduce mucho la pérdida de calor corporal.","b","decathlon","manta termica emergencia","calor-frio"],
@@ -1092,7 +1099,11 @@ climatologia:[
   ["Lona tipo tarp 3×3 m","Refugio rápido contra lluvia y viento en muchas configuraciones.","m","decathlon","tarp lona","refugio"],
   ["Tienda de campaña de 3 estaciones","Refugio rápido y fiable, mucho mejor que improvisar.","m","decathlon","tienda campaña 3 estaciones","refugio"],
   ["Saco vivac impermeable","Protege el saco de agua, nieve y viento sin necesidad de tienda.","m","decathlon","funda vivac","refugio"],
-  ["Tienda de 4 estaciones / expedición","Aguanta nieve y viento fuerte de montaña.","a","","","refugio"]
+  ["Tienda de 4 estaciones / expedición","Aguanta nieve y viento fuerte de montaña.","a","","","refugio"],
+  ["Saco de emergencia térmico (bivy aluminizado)", "Como una manta térmica pero cerrada: conserva mucho mejor el calor y pesa unos 100–200 g.", "b", "amazon", "saco emergencia termico", "calor-frio"],
+  ["Poncho-tarp militar", "Chubasquero que se abre en lona para montar un refugio rápido; dos piezas en una.", "m", "amazon", "poncho tarp militar", "refugio"],
+  ["Catre o camastro plegable", "Te separa del suelo frío y húmedo en un refugio o una evacuación larga.", "m", "decathlon", "catre plegable camping", "refugio"],
+  ["Pañuelo shemagh", "Protege del sol, el frío y el polvo; prefiltra agua turbia antes de potabilizarla.", "b", "amazon", "shemagh", "ropa-tiers"]
 ],
 herramientas:[
   ["Multiherramienta (tipo Leatherman / Victorinox)","Alicates, cortacables, cuchilla, sierra y destornilladores en el bolsillo.","b","amazon","multiherramienta leatherman","herramientas-manuales"],
@@ -1124,7 +1135,13 @@ herramientas:[
   ["Surtido de tornillos, tacos y arandelas (M4–M8)","Fijaciones en madera, pared y metal.","m","leroy","surtido tornillos tacos","accesorios-otros"],
   ["Cinchas con trinquete","Asegurar cargas en coche, baca o remolque.","m","leroy","cincha trinquete","accesorios-otros"],
   ["Caja de herramientas rígida","Todo ordenado, seco y listo para llevar.","m","leroy","caja de herramientas","accesorios-otros"],
-  ["Sierra de cadena de bolsillo","Cortar troncos gruesos a dos manos con muy poco peso.","a","amazon","sierra cadena bolsillo","accesorios-otros"]
+  ["Sierra de cadena de bolsillo","Cortar troncos gruesos a dos manos con muy poco peso.","a","amazon","sierra cadena bolsillo","accesorios-otros"],
+  ["Pala táctica plegable multifunción", "Pala, pico, hacha, sierra y cuchilla en una sola herramienta de mochila. Más versátil que robusta: para cavar mucho, una pala de verdad.", "a", "amazon", "pala tactica plegable multifuncion", "herramientas-manuales"],
+  ["Bomba de sifón manual (combustible y agua)", "Trasvasa gasolina, gasoil o agua sin chupar del tubo. Usa una para combustible y otra distinta para agua potable.", "a", "amazon", "bomba sifon manual combustible", "accesorios-otros"],
+  ["Cuchillo de hoja fija (tipo Mora o Glock FM78)", "Más robusto que una navaja para leña, cuerdas y tareas de campo. Llévalo solo cuando haya un motivo justificado (campo, trabajo).", "b", "amazon", "cuchillo hoja fija mora", "herramientas-manuales"],
+  ["Afilador portátil de diamante o carburo", "Un filo cuidado corta mejor y es más seguro: cabe en el bolsillo y sirve para cuchillo, hacha y tijeras.", "b", "amazon", "afilador portatil diamante", "herramientas-manuales"],
+  ["Cuerda semiestática 10–11 mm (30 m)", "Izar cargas, asegurar una lona o un árbol y hacer de tendedero de emergencia. Descolgarse con ella solo con formación.", "m", "decathlon", "cuerda semiestatica", "accesorios-otros"],
+  ["Llave multiusos de armarios y grifos", "Cuadradillos y triángulos para abrir registros, armarios de contadores y grifos de jardín de tu propia vivienda.", "b", "amazon", "llave multiusos armarios cuadradillo", "accesorios-otros"]
 ],
 transporte:[
   ["Mochila de evacuación 40 L","Para dejar el coche y seguir a pie con agua, comida, luz y botiquín.","m","decathlon","mochila 40 litros trekking","general"],
@@ -1188,7 +1205,10 @@ transporte:[
   ["Multímetro digital","Mide voltaje, polaridad, fusibles y estado real de baterías.","m","amazon","multimetro digital","accesorios-electricidad"],
   ["Conectores Anderson + fusibles","Une paneles y baterías de forma segura y protegida.","m","amazon","conectores anderson fusible","accesorios-electricidad"],
   ["Regulador de carga MPPT","Protege la batería y saca más energía al panel.","a","amazon","regulador mppt","accesorios-electricidad"],
-  ["Inversor de onda senoidal pura 1.000 W","Convierte 12 V en 230 V aptos para electrónica.","a","amazon","inversor onda pura 1000w","accesorios-electricidad"]
+  ["Inversor de onda senoidal pura 1.000 W","Convierte 12 V en 230 V aptos para electrónica.","a","amazon","inversor onda pura 1000w","accesorios-electricidad"],
+  ["Bolsa Faraday para generador (Mission Darkness Dry Shield)", "Guarda un generador o estación de energía estanco y protegido frente a pulsos electromagnéticos.", "a", "amazon", "mission darkness faraday", "accesorios-electricidad"],
+  ["Protector EMP / sobretensiones para el cuadro (EMP Shield EU)", "Protege la instalación de la casa de rayos y picos de tensión; instalación por electricista autorizado.", "a", "amazon", "emp shield", "accesorios-electricidad"],
+  ["Barras de luz química (cyalume)", "Hasta 12 h de luz sin pilas ni chispa: seguras si hay olor a gas y útiles para señalizar.", "b", "amazon", "barras luz quimica", "accesorios-electricidad"]
 ],
 tecnologia:[
   ["Radio AM/FM a pilas","Información oficial en un apagón; semanas con un juego de pilas.","b","amazon","radio portatil pilas am fm","radio-walkies"],
@@ -1220,7 +1240,10 @@ tecnologia:[
   ["Memoria USB cifrada","Tus documentos siempre contigo y seguros.","m","amazon","memoria usb cifrada","datos-ciberseguridad"],
   ["Disco SSD externo","Copia de seguridad 3-2-1 fuera del ordenador.","m","amazon","ssd externo 1tb","datos-ciberseguridad"],
   ["Llave de seguridad FIDO2","Protege tus cuentas aunque te roben la contraseña.","m","amazon","yubikey","datos-ciberseguridad"],
-  ["Bolsa Faraday","Aísla móvil o llaves del coche de señales y rastreo.","a","amazon","bolsa faraday","datos-ciberseguridad"]
+  ["Bolsa Faraday","Aísla móvil o llaves del coche de señales y rastreo.","a","amazon","bolsa faraday","datos-ciberseguridad"],
+  ["TYT MD-UV390 (DMR, IP67)", "Walkie bibanda analógico y digital DMR, sumergible y robusto. Escuchar es libre; transmitir exige licencia de radioaficionado.", "a", "amazon", "tyt md-uv390", "radio-walkies"],
+  ["Xiegu X6200 (transceptor HF portátil)", "Onda corta con batería integrada: contactos a cientos o miles de km sin repetidores ni internet. Requiere licencia.", "a", "amazon", "xiegu x6200", "radio-walkies"],
+  ["Antena HF portátil JPC-12", "Vertical plegable de 7 a 52 MHz que se monta en minutos: convierte una radio HF en estación de campo.", "a", "amazon", "antena jpc-12", "radio-walkies"]
 ],
 salud:[
   ["Manual de primeros auxilios en papel","Funciona sin batería, cobertura ni internet.","b","amazon","manual primeros auxilios","primeros-auxilios"],
@@ -1252,7 +1275,8 @@ salud:[
   ["Parche torácico con válvula","Sella heridas abiertas de tórax. Requiere formación.","a","amazon","chest seal parche toracico","botiquin"],
   ["Pastillero semanal hermético","Medicación personal organizada y protegida.","b","amazon","pastillero semanal","botiquin"],
   ["Sales de rehidratación oral","Lo más útil ante diarrea, vómitos o calor extremo.","b","amazon","sales rehidratacion oral","naturaleza"],
-  ["Guía de plantas y setas de España","Identificar antes de comer: evita confusiones mortales.","m","amazon","guia plantas setas españa","naturaleza"]
+  ["Guía de plantas y setas de España","Identificar antes de comer: evita confusiones mortales.","m","amazon","guia plantas setas españa","naturaleza"],
+  ["Mochila de primera intervención completa (Scherber First Responder)", "Botiquín profesional con material de trauma, inmovilización y control de hemorragias. Solo rinde con formación: haz antes un curso de primeros auxilios o SVB.", "a", "amazon", "scherber first responder bag", "botiquin"]
 ],
 defensa:[
   ["Alarma personal 130 dB","Sirena al tirar de la anilla: pide ayuda sin enfrentarte.","b","amazon","alarma personal defensa","defensa-personal"],
@@ -1316,7 +1340,10 @@ construccion:[
   ["Convertidor DC-DC 12 V a USB-C PD 100 W","Alimenta la Starlink Mini desde una batería sin inversor.","m","amazon","convertidor 12v usb c pd 100w","otros-construccion"],
   ["SAI de 1.000 VA","Router, alarma y cámaras encendidos en un corte.","m","amazon","sai 1000va","otros-construccion"],
   ["Protector de sobretensiones para cuadro","Protege equipos de rayos y picos de tensión. Lo instala un electricista.","m","leroy","protector sobretensiones cuadro electrico","otros-construccion"],
-  ["Cámara 4G con panel solar","Vigila linderos sin luz ni wifi.","m","amazon","camara 4g solar","otros-construccion"]
+  ["Cámara 4G con panel solar","Vigila linderos sin luz ni wifi.","m","amazon","camara 4g solar","otros-construccion"],
+  ["Alarma perimetral inalámbrica (alcance ~800 m)", "Sensores de movimiento en el camino o la valla que avisan a un receptor en casa: sabes que alguien se acerca antes de que llegue.", "a", "amazon", "alarma perimetral inalambrica exterior", "seguridad-hogar"],
+  ["Bloqueador de puertas portátil", "Refuerza en segundos una puerta que abre hacia dentro (casa, hotel); sin obras.", "b", "amazon", "bloqueador puerta portatil", "seguridad-hogar"],
+  ["Alarma de anilla para cable trampa (tripwire)", "Al tensar el cable, una sirena avisa de que alguien cruza un paso o una valla. Sin cartuchos ni pirotecnia.", "b", "amazon", "alarma tripwire sirena", "seguridad-hogar"]
 ],
 otros:[
   ["Bolsa estanca para documentos","Papeles y móvil a salvo del agua.","b","decathlon","bolsa estanca"],
@@ -1333,7 +1360,8 @@ otros:[
   ["Bolsas de compresión","Más ropa en menos espacio.","b","decathlon","bolsa compresion"],
   ["Cinta reflectante","Hacerte visible de noche.","b","leroy","cinta reflectante"],
   ["Libreta impermeable y lápiz","Notas que no se borran con agua.","b","amazon","libreta impermeable"],
-  ["Mochila infantil de emergencia","Cada niño con su propio pequeño kit.","m","decathlon","mochila niño"]
+  ["Mochila infantil de emergencia","Cada niño con su propio pequeño kit.","m","decathlon","mochila niño"],
+  ["Libreta impermeable y lápiz", "Anotar contactos, rutas, dosis y horas aunque llueva y sin batería.", "b", "amazon", "libreta impermeable", "otros-varios"]
 ]
 };
 AREAS.forEach(a=>{ if(TOP[a.id]) a.top = TOP[a.id].map(([n,why,lvl,s,q,g])=> q.startsWith("http") ? {n,why,lvl,s,url:q,g} : {n,why,lvl,s,q,g}); });
@@ -1537,7 +1565,7 @@ function viewPortada(a){
   <div class="scene-wrap">
     <div class="scene-view">
       <img src="${ROOT}img/portada.svg" width="200" height="250" alt="Escena de granja pixelada al atardecer azul con montañas nevadas, cabaña de madera con paneles solares, molino de viento, huerto, hoguera, un superviviente armado con su perro y un robot ayudante" fetchpriority="high">
-      <nav class="hotspots" aria-label="Explora la granja"><a class="hs hs-b" href="${url("climatologia")}" data-go="climatologia" style="left:0.00%;top:0.00%;width:100.00%;height:40.00%" aria-label="Cielo y montañas · Climatología"><span>Cielo y montañas · Climatología</span></a><a class="hs" href="${url("construccion")}" data-go="construccion" style="left:35.00%;top:42.00%;width:30.50%;height:26.80%" aria-label="Casa · Construcción y gremios"><span>Casa · Construcción y gremios</span></a><a class="hs hs-r" href="${url("agua-comida", "agricultura-emergencia")}" data-go="agua-comida/agricultura-emergencia" style="left:80.00%;top:54.40%;width:11.50%;height:12.00%" aria-label="Frutales · Agricultura"><span>Frutales · Agricultura</span></a><a class="hs hs-l" href="${url("agua-comida", "agricultura-emergencia")}" data-go="agua-comida/agricultura-emergencia" style="left:3.50%;top:70.00%;width:8.00%;height:8.80%" aria-label="Frutales · Agricultura"><span>Frutales · Agricultura</span></a><a class="hs hs-r" href="${url("agua-comida", "agricultura-emergencia")}" data-go="agua-comida/agricultura-emergencia" style="left:62.00%;top:71.20%;width:31.50%;height:18.80%" aria-label="Huerto · Agricultura de emergencia"><span>Huerto · Agricultura de emergencia</span></a><a class="hs hs-r" href="${url("tecnologia", "otros-tecnologia")}" data-go="tecnologia/otros-tecnologia" style="left:78.50%;top:76.00%;width:12.00%;height:12.40%" aria-label="Robot · IA y recursos offline"><span>Robot · IA y recursos offline</span></a><a class="hs" href="${url("salud")}" data-go="salud" style="left:28.50%;top:78.80%;width:11.00%;height:12.00%" aria-label="Superviviente · Salud"><span>Superviviente · Salud</span></a><a class="hs" href="${url("defensa", "defensa-personal")}" data-go="defensa/defensa-personal" style="left:38.50%;top:83.60%;width:10.50%;height:7.20%" aria-label="Perro guardián · Defensa"><span>Perro guardián · Defensa</span></a><a class="hs" href="${url("energia-fuego", "electricidad-baterias")}" data-go="energia-fuego/electricidad-baterias" style="left:41.00%;top:47.60%;width:19.50%;height:6.00%" aria-label="Paneles solares · Electricidad"><span>Paneles solares · Electricidad</span></a><a class="hs" href="${url("tecnologia", "radio-walkies")}" data-go="tecnologia/radio-walkies" style="left:42.00%;top:31.20%;width:11.50%;height:16.40%" aria-label="Antena · Comunicaciones"><span>Antena · Comunicaciones</span></a><a class="hs" href="${url("defensa", "defensa-avanzada")}" data-go="defensa/defensa-avanzada" style="left:53.00%;top:43.60%;width:7.00%;height:4.40%" aria-label="Dron · Seguridad avanzada"><span>Dron · Seguridad avanzada</span></a><a class="hs" href="${url("energia-fuego", "electricidad-baterias")}" data-go="energia-fuego/electricidad-baterias" style="left:26.50%;top:42.40%;width:12.00%;height:14.00%" aria-label="Molino eólico · Energía"><span>Molino eólico · Energía</span></a><a class="hs hs-l" href="${url("transporte", "coche-preparado")}" data-go="transporte/coche-preparado" style="left:9.00%;top:52.80%;width:21.00%;height:8.80%" aria-label="Camioneta · Transporte"><span>Camioneta · Transporte</span></a><a class="hs" href="${url("energia-fuego", "fuego")}" data-go="energia-fuego/fuego" style="left:12.00%;top:76.80%;width:14.00%;height:12.40%" aria-label="Hoguera · Fuego"><span>Hoguera · Fuego</span></a><a class="hs" href="${url("agua-comida", "agua")}" data-go="agua-comida/agua" style="left:68.50%;top:49.20%;width:8.00%;height:11.20%" aria-label="Depósito · Agua"><span>Depósito · Agua</span></a><a class="hs" href="${url("energia-fuego", "fuego")}" data-go="energia-fuego/fuego" style="left:65.00%;top:60.40%;width:13.50%;height:7.60%" aria-label="Leña · Fuego"><span>Leña · Fuego</span></a><a class="hs" href="${url("climatologia", "refugio")}" data-go="climatologia/refugio" style="left:28.00%;top:66.00%;width:14.50%;height:13.20%" aria-label="Búnker · Refugios"><span>Búnker · Refugios</span></a><a class="hs hs-b" href="${url("construccion", "seguridad-hogar")}" data-go="construccion/seguridad-hogar" style="left:0.00%;top:90.40%;width:100.00%;height:8.00%" aria-label="Valla · Seguridad del hogar"><span>Valla · Seguridad del hogar</span></a><a class="hs hs-l" href="${url("construccion", "seguridad-hogar")}" data-go="construccion/seguridad-hogar" style="left:5.00%;top:44.80%;width:7.00%;height:4.00%" aria-label="Cámara · Seguridad"><span>Cámara · Seguridad</span></a><a class="hs hs-r" href="${url("construccion", "seguridad-hogar")}" data-go="construccion/seguridad-hogar" style="left:89.00%;top:44.80%;width:6.00%;height:4.00%" aria-label="Cámara · Seguridad"><span>Cámara · Seguridad</span></a></nav>
+      <nav class="hotspots" aria-label="Explora la granja"><a class="hs hs-b" href="${url("climatologia")}" data-go="climatologia" style="left:0.00%;top:0.00%;width:100.00%;height:40.00%" aria-label="Cielo y montañas · Climatología"><span>Cielo y montañas · Climatología</span></a><a class="hs" href="${url("construccion")}" data-go="construccion" style="left:35.00%;top:42.00%;width:30.50%;height:26.80%" aria-label="Casa · Construcción y gremios"><span>Casa · Construcción y gremios</span></a><a class="hs hs-r" href="${url("agua-comida", "agricultura-emergencia")}" data-go="agua-comida/agricultura-emergencia" style="left:80.00%;top:54.40%;width:11.50%;height:12.00%" aria-label="Frutales · Agricultura"><span>Frutales · Agricultura</span></a><a class="hs hs-l" href="${url("agua-comida", "agricultura-emergencia")}" data-go="agua-comida/agricultura-emergencia" style="left:3.50%;top:70.00%;width:8.00%;height:8.80%" aria-label="Frutales · Agricultura"><span>Frutales · Agricultura</span></a><a class="hs hs-r" href="${url("agua-comida", "agricultura-emergencia")}" data-go="agua-comida/agricultura-emergencia" style="left:62.00%;top:71.20%;width:31.50%;height:18.80%" aria-label="Huerto · Agricultura de emergencia"><span>Huerto · Agricultura de emergencia</span></a><a class="hs" href="${url("agua-comida", "animales-granja")}" data-go="agua-comida/animales-granja" style="left:50.00%;top:81.60%;width:11.00%;height:9.60%" aria-label="Gallinas · Animales de granja"><span>Gallinas · Animales de granja</span></a><a class="hs hs-r" href="${url("tecnologia", "otros-tecnologia")}" data-go="tecnologia/otros-tecnologia" style="left:78.50%;top:76.00%;width:12.00%;height:12.40%" aria-label="Robot · IA y recursos offline"><span>Robot · IA y recursos offline</span></a><a class="hs" href="${url("salud")}" data-go="salud" style="left:28.50%;top:78.80%;width:11.00%;height:12.00%" aria-label="Superviviente · Salud"><span>Superviviente · Salud</span></a><a class="hs" href="${url("defensa", "defensa-personal")}" data-go="defensa/defensa-personal" style="left:38.50%;top:83.60%;width:10.50%;height:7.20%" aria-label="Perro guardián · Defensa"><span>Perro guardián · Defensa</span></a><a class="hs" href="${url("energia-fuego", "electricidad-baterias")}" data-go="energia-fuego/electricidad-baterias" style="left:41.00%;top:47.60%;width:19.50%;height:6.00%" aria-label="Paneles solares · Electricidad"><span>Paneles solares · Electricidad</span></a><a class="hs" href="${url("tecnologia", "radio-walkies")}" data-go="tecnologia/radio-walkies" style="left:42.00%;top:31.20%;width:11.50%;height:16.40%" aria-label="Antena · Comunicaciones"><span>Antena · Comunicaciones</span></a><a class="hs" href="${url("defensa", "defensa-avanzada")}" data-go="defensa/defensa-avanzada" style="left:53.00%;top:43.60%;width:7.00%;height:4.40%" aria-label="Dron · Seguridad avanzada"><span>Dron · Seguridad avanzada</span></a><a class="hs" href="${url("energia-fuego", "electricidad-baterias")}" data-go="energia-fuego/electricidad-baterias" style="left:26.50%;top:42.40%;width:12.00%;height:14.00%" aria-label="Molino eólico · Energía"><span>Molino eólico · Energía</span></a><a class="hs hs-l" href="${url("transporte", "coche-preparado")}" data-go="transporte/coche-preparado" style="left:9.00%;top:52.80%;width:21.00%;height:8.80%" aria-label="Camioneta · Transporte"><span>Camioneta · Transporte</span></a><a class="hs" href="${url("energia-fuego", "fuego")}" data-go="energia-fuego/fuego" style="left:12.00%;top:76.80%;width:14.00%;height:12.40%" aria-label="Hoguera · Fuego"><span>Hoguera · Fuego</span></a><a class="hs" href="${url("agua-comida", "agua")}" data-go="agua-comida/agua" style="left:68.50%;top:49.20%;width:8.00%;height:11.20%" aria-label="Depósito · Agua"><span>Depósito · Agua</span></a><a class="hs" href="${url("energia-fuego", "fuego")}" data-go="energia-fuego/fuego" style="left:65.00%;top:60.40%;width:13.50%;height:7.60%" aria-label="Leña · Fuego"><span>Leña · Fuego</span></a><a class="hs" href="${url("climatologia", "refugio")}" data-go="climatologia/refugio" style="left:28.00%;top:66.00%;width:14.50%;height:13.20%" aria-label="Búnker · Refugios"><span>Búnker · Refugios</span></a><a class="hs hs-b" href="${url("construccion", "seguridad-hogar")}" data-go="construccion/seguridad-hogar" style="left:0.00%;top:90.40%;width:100.00%;height:8.00%" aria-label="Valla · Seguridad del hogar"><span>Valla · Seguridad del hogar</span></a><a class="hs hs-l" href="${url("construccion", "seguridad-hogar")}" data-go="construccion/seguridad-hogar" style="left:5.00%;top:44.80%;width:7.00%;height:4.00%" aria-label="Cámara · Seguridad"><span>Cámara · Seguridad</span></a><a class="hs hs-r" href="${url("construccion", "seguridad-hogar")}" data-go="construccion/seguridad-hogar" style="left:89.00%;top:44.80%;width:6.00%;height:4.00%" aria-label="Cámara · Seguridad"><span>Cámara · Seguridad</span></a></nav>
     </div>
     <p class="hs-hint">▸ Pasa el ratón (o toca) por el dibujo para ir a cada área</p>
   </div>
